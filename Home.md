@@ -8,7 +8,7 @@ A optional Discord Bot to provide additional features to Lands is available for 
 5. Create or edit an existing Discord application in your [Discord Developer Portal](https://discord.com/developers).\
    The bot requires the following scopes: bot, applications.commands\
    Required permissions: Manage Channels, View Channels, Send Messages, Manage Messages, Read Message History, Add Reactions\
-   Also, the Server Members Gateway Intent needs to be enabled for this application.
+   Also, the Server Members Gateway Intent needs to be enabled for this application.\
    Example: https://i.imgur.com/dWOB4jZ.png
 4. Insert the bot token into the LandsDiscordBot config.yml file, which is located at /plugins/LandsDiscordBot:
 ```
