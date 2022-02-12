@@ -11,7 +11,7 @@ An optional Discord Bot to provide additional features to Lands is available for
    Replace ENTER_BOT_ID with the application ID of your bot. It can be found at the general information page.\
    **5.2** Enable the Member's Gateway Intent. ([Example](https://i.imgur.com/0ZSQzX7.png))
  
-### 6. Insert the Bot Token into the LandsDiscordBot config.yml file, which is located at /plugins/LandsDiscordBot:
+### 6. Insert the Bot Token into the LandsDiscordBot config.yml file, which is located at /plugins/LandsDiscordBot
 ```
 # Bot configuration
 bot:
