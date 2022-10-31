@@ -25,7 +25,7 @@ You can find the bot token on the Bot page.
 [DiscordSRV](https://www.spigotmc.org/resources/18494/) support is built into LandsDiscordBot. However, you can also add support for other link manager plugins by hooking into the LandsDiscordBotAPI. While you can use the LandsDiscordBot without any link manager plugin installed, it is recommended to install one to be able to use all features of the bot.
 
 ### 8. Configure the Chat Category in the LandsDiscordBot Config 
-To get the ID of a Discord category or channel, you must have the Developer Mode enabled in your Discord client. If there are channels in the category that don't belong to the LandsDiscordBot, please make sure to list them in the `keep_list` option to make sure they don't get deleted.
+To get the ID of a Discord category or channel, you must have the Developer Mode enabled in your Discord client.
 ```
 # Categories configuration
 categories:
