@@ -1,15 +1,15 @@
 An optional Discord Bot to provide additional features to Lands is available for download [here](https://www.spigotmc.org/resources/74047/).
 
 ## Setup instructions:
-### 1. Stop your server.
-### 2. Install Lands: https://www.spigotmc.org/resources/53313/
-### 3. Install LandsDiscordBot: https://www.spigotmc.org/resources/74047/
-### 4. Start the Server to let the Config File generate, and then stop it again.
+1. Stop your server.
+2. Install Lands: https://www.spigotmc.org/resources/53313/
+3. Install LandsDiscordBot: https://www.spigotmc.org/resources/74047/
+4. Start the Server to let the Config File generate, and then stop it again.
 ### 5. Create or edit an existing Discord Application in your [Discord Developer Portal](https://discord.com/developers).
-   **Invite with pre-configured Permissions**\
-   **5.1.** You can use this URL to add the bot with all required permissions: `https://discord.com/api/oauth2/authorize?client_id=ENTER_BOT_ID_HERE&permissions=76880&scope=bot%20applications.commands`\
+5.1. You can use this URL to add the bot with all required permissions:\
+`https://discord.com/api/oauth2/authorize?client_id=ENTER_BOT_ID_HERE&permissions=76880&scope=bot%20applications.commands`\
    Replace ENTER_BOT_ID with the application ID of your bot. It can be found at the general information page.\
-   **5.2** Enable the Server Members and Message Content Intent. ([Example](https://imgur.com/aWn8Dg6.png))
+5.2 Enable the Server Members and Message Content Intent in the bot section. ([Example](https://imgur.com/aWn8Dg6.png))
  
 ### 6. Insert the Bot Token into the LandsDiscordBot config.yml file, which is located at /plugins/LandsDiscordBot
 ```
