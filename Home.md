@@ -1,10 +1,10 @@
 An optional Discord Bot to provide additional features to Lands is available for download [here](https://www.spigotmc.org/resources/74047/).
 
 ## Setup instructions:
-1. Stop your server.
-2. Install Lands: https://www.spigotmc.org/resources/53313/
-3. Install LandsDiscordBot: https://www.spigotmc.org/resources/74047/
-4. Start the Server to let the Config File generate, and then stop it again.
+### 1. Stop your server.
+### 2. Install Lands: https://www.spigotmc.org/resources/53313/
+### 3. Install LandsDiscordBot: https://www.spigotmc.org/resources/74047/
+### 4. Start the Server to let the Config File generate, and then stop it again.
 ### 5. Create or edit an existing Discord Application in your [Discord Developer Portal](https://discord.com/developers).
 5.1. You can use this URL to add the bot with all required permissions:\
 `https://discord.com/api/oauth2/authorize?client_id=ENTER_BOT_ID_HERE&permissions=76880&scope=bot%20applications.commands`\
